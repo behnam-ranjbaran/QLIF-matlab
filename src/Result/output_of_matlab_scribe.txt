@@ -1,0 +1,189 @@
+=======================================================
+    QLIF Neural Network 
+=======================================================
+
+Step 1: Initializing configuration...
+No GPU detected, using CPU computation
+Step 2: Initializing data loader...
+Step 3: Initializing network trainer...
+Initializing network layers...
+Network layers initialized successfully
+Adam optimizer initialized
+Step 4: Initializing network evaluator...
+
+==================================================
+                  TRAINING PHASE
+==================================================
+Starting training...
+
+=== QLIF Network Configuration ===
+Network Architecture:
+  Input Layer:  784 neurons
+  Hidden Layer: 1000 neurons
+  Output Layer: 10 neurons
+  Time Steps:   25
+
+Training Parameters:
+  Batch Size:   200
+  Epochs:       1
+  Learning Rate: 0.000100
+
+Hardware:
+  GPU Enabled:  No
+
+Output Settings:
+  Save Models:  Yes
+  Save Plots:   Yes
+  Verbose:      Yes
+=====================================
+
+Loading MNIST dataset...
+Reading images from C:\Users\behna\OneDrive\Desktop\QSNN-main\Matlab_Version\src\dataset\mnist\train-images-idx3-ubyte
+Found 60000 images of size 28x28
+Reading labels from C:\Users\behna\OneDrive\Desktop\QSNN-main\Matlab_Version\src\dataset\mnist\train-labels-idx1-ubyte
+Found 60000 labels
+Reading images from C:\Users\behna\OneDrive\Desktop\QSNN-main\Matlab_Version\src\dataset\mnist\t10k-images-idx3-ubyte
+Found 10000 images of size 28x28
+Reading labels from C:\Users\behna\OneDrive\Desktop\QSNN-main\Matlab_Version\src\dataset\mnist\t10k-labels-idx1-ubyte
+Found 10000 labels
+Successfully loaded MNIST dataset!
+Training set: 60000 images
+Test set: 10000 images
+Preprocessing data...
+
+--- Epoch 1/1 ---
+Epoch 1, Batch 50: Train Loss=52.5369, Test Loss=52.6871, Train Acc=66.00%, Test Acc=56.50%
+Epoch 1, Batch 100: Train Loss=53.3641, Test Loss=52.8533, Train Acc=57.50%, Test Acc=63.50%
+Epoch 1, Batch 150: Train Loss=53.4402, Test Loss=53.1486, Train Acc=64.00%, Test Acc=62.50%
+Epoch 1, Batch 200: Train Loss=53.6544, Test Loss=53.6744, Train Acc=57.00%, Test Acc=58.50%
+Epoch 1, Batch 250: Train Loss=53.8697, Test Loss=53.6767, Train Acc=53.50%, Test Acc=56.00%
+Epoch 1, Batch 300: Train Loss=53.3572, Test Loss=53.6664, Train Acc=68.50%, Test Acc=57.00%
+Epoch 1 completed in 00:04:29.06
+Model saved to: models\model_epoch_1.mat
+
+Training completed in 00:04:30.09
+
+==================================================
+                 EVALUATION PHASE
+==================================================
+
+=== Network Evaluation ===
+
+Evaluating on train set...
+Evaluating on train set...
+
+[===                                               ] 6.7% (20/300)
+[=======                                           ] 13.3% (40/300)
+[==========                                        ] 20.0% (60/300)
+[=============                                     ] 26.7% (80/300)
+[=================                                 ] 33.3% (100/300)
+[====================                              ] 40.0% (120/300)
+[=======================                           ] 46.7% (140/300)
+[===========================                       ] 53.3% (160/300)
+[==============================                    ] 60.0% (180/300)
+[=================================                 ] 66.7% (200/300)
+[=====================================             ] 73.3% (220/300)
+[========================================          ] 80.0% (240/300)
+[===========================================       ] 86.7% (260/300)
+[===============================================   ] 93.3% (280/300)
+[==================================================] 100.0% (300/300)
+
+TRAIN Set Results:
+  Accuracy: 57.17% (34303/60000 correct)
+  Average Loss: 53.5811
+
+--- TRAIN Set Results ---
+Overall Accuracy: 0.5717 (57.17%)
+Weighted Precision: 0.5926
+Weighted Recall: 0.5717
+Weighted F1-Score: 0.5779
+
+Per-Class Metrics:
+Class	Precision	Recall		F1-Score
+-----	---------	------		--------
+0	0.7824		0.6630		0.7178
+1	0.8340		0.8187		0.8263
+2	0.6288		0.6188		0.6238
+3	0.4774		0.5581		0.5146
+4	0.4262		0.5621		0.4848
+5	0.4586		0.4982		0.4776
+6	0.7996		0.6580		0.7219
+7	0.6357		0.4546		0.5301
+8	0.5508		0.5206		0.5353
+9	0.2880		0.3318		0.3083
+
+Evaluating on test set...
+Evaluating on test set...
+
+[====================                              ] 40.0% (20/50)
+[========================================          ] 80.0% (40/50)
+TEST Set Results:
+  Accuracy: 56.62% (5662/10000 correct)
+  Average Loss: 53.6093
+
+--- TEST Set Results ---
+Overall Accuracy: 0.5662 (56.62%)
+Weighted Precision: 0.5908
+Weighted Recall: 0.5662
+Weighted F1-Score: 0.5738
+
+Per-Class Metrics:
+Class	Precision	Recall		F1-Score
+-----	---------	------		--------
+0	0.7837		0.6878		0.7326
+1	0.8707		0.8185		0.8438
+2	0.6257		0.6221		0.6239
+3	0.4511		0.5475		0.4946
+4	0.4040		0.5316		0.4591
+5	0.4620		0.4978		0.4792
+6	0.7884		0.6263		0.6981
+7	0.6454		0.4533		0.5326
+8	0.5479		0.5051		0.5256
+9	0.2864		0.3370		0.3097
+
+=== Evaluation Complete ===
+
+==================================================
+                VISUALIZATION PHASE
+==================================================
+
+=== Generating Full Evaluation Report ===
+Training history plot saved to: C:\Users\behna\OneDrive\Desktop\QSNN-main\Matlab_Version\src\plots\training_history.png
+Confusion matrix plot saved to: C:\Users\behna\OneDrive\Desktop\QSNN-main\Matlab_Version\src\plots\confusion_matrix_test.png
+Class metrics plot saved to: plots\class_metrics_test.png
+Timing analysis plot saved to: plots\timing_analysis.png
+All evaluation plots generated
+Detailed results saved to: C:\Users\behna\OneDrive\Desktop\QSNN-main\Matlab_Version\src\plots\evaluation_results.mat
+=== Report Generation Complete ===
+
+==================================================
+                  FINAL SUMMARY
+==================================================
+
+=== Performance Summary ===
+Training Time:     00:04:30.09
+Evaluation Time:   00:02:43.75
+Visualization Time: 00:00:04.93
+Total Time:        00:07:18.77
+
+=== Network Architecture ===
+Input Layer:   784 neurons (28x28 MNIST images)
+Hidden Layer:  1000 QLIF neurons
+Output Layer:  10 neurons (digit classes)
+Time Steps:    25 steps per inference
+
+=== Training Configuration ===
+Epochs:        1
+Batch Size:    200
+Learning Rate: 0.000
+Optimizer:     Adam (β₁=0.900, β₂=0.999)
+
+=== Final Results ===
+Test Accuracy: 56.62%
+Avg Precision: 58.65%
+Avg Recall:    56.27%
+Avg F1-Score:  56.99%
+
+=== Files Generated ===
+✓ Network models saved in: models/
+✓ Visualization plots saved in: plots/
